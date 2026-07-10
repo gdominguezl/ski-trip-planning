@@ -153,12 +153,18 @@ res.json(order.toPrimitives());
 
 ## Non-Negotiable Rules
 
-### ❌ I will NEVER:
+### ❌ I will NEVER (for new code):
 1. Call another UseCase from a UseCase
 2. Import a UseCase from another module
 3. Put business logic in the use case (delegate to domain)
 4. Have multiple public methods (only `execute`)
 5. Depend on infrastructure directly (use ports)
+
+### ⚠️ For existing code:
+If I find code that violates these rules, I will:
+1. Ask the Technical Lead: "I found a UseCase that calls another UseCase. Should I refactor it?"
+2. Wait for explicit approval before refactoring
+3. Never assume violation = error
 
 ### ✅ I will ALWAYS:
 1. Have a single `execute` method with primitive parameters (or Request DTO if more than 3 params)

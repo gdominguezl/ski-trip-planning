@@ -102,8 +102,10 @@ src/[module]/
 
 ## Non-Negotiable Rules
 
-### ❌ NEVER:
+### ❌ NEVER (without explicit human approval):
 1. Mock repositories in UseCase tests (use InMemory instead)
+   - Exception: If the Technical Lead explicitly requests mocks, follow their direction
+   - Always ask first: "I notice you're using mocks. Our standard is InMemory. Should I refactor?"
 2. Put HTTP/storage logic in the repository interface
 3. Return API responses or DTOs from repositories (return entities)
 4. Use repository implementations directly in domain layer

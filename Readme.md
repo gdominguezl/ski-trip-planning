@@ -170,52 +170,79 @@ This frontend is designed to work with the `backend-template`:
 1. Start the backend on port 8080
 2. Run `npm start`
 
-## Cursor IDE
+## AI-Assisted Development
 
-This project includes Cursor commands and rules for AI-assisted development following XP practices.
+This project includes comprehensive workflows, rules, and skills for AI-assisted development following Extreme Programming (XP) principles.
 
-### Commands
+### Global Agent Rules
 
-Located in `.cursor/commands/`:
+Located in `.devin/AGENTS.md`:
 
-| Command | Description |
-|---------|-------------|
-| `/validate` | Run full validation (compile + lint + test) and fix errors |
-| `/tdd` | Start TDD cycle for a new feature |
-| `/tests` | Generate tests for existing code |
-| `/refactor` | Refactor code following design rules |
-| `/refactor-tests` | Refactor tests to follow testing standards |
-| `/rename` | Rename symbols across the codebase |
-| `/tpp` | Apply Transformation Priority Premise |
-| `/ux-review` | Review UI/UX and suggest improvements |
+Defines the role of agents (Navigator + Driver) in pair programming with a human Technical Lead. Covers:
+- XP values: Communication, Simplicity, Feedback, Courage, Respect
+- TDD cycle (REASON → RED → GREEN → REFACTOR → RE-EVALUATE)
+- Inside-out development flow
+- Design standards (naming, functions, classes, comments, error handling)
+- Non-negotiable rules and scope control
 
-### Rules
+### Workflows & Procedures
 
-Located in `.cursor/rules/`:
+Located in `.devin/procedures/`:
 
-**XP Practices:**
-- `agent-xp.mdc` - XP agent behavior (navigator + driver)
-- `practices-tdd.mdc` - TDD cycle and TPP
-- `practices-testing.mdc` - Testing standards (no mocks)
-- `practices-inside-out.mdc` - Inside-out development flow
+**Validate Procedure** (`validate.md`):
+- Full project validation workflow
+- Executes: TypeScript compilation → Linting → Unit tests → Integration tests → E2E tests
+- Success criteria and failure handling
+- Shortcut commands: `npm run validate` and `npm run validate:full`
 
-**Architecture:**
-- `architecture--hexagonal.mdc` - Hexagonal architecture overview
-- `architecture-domain-*.mdc` - Domain layer rules
-- `architecture-application-*.mdc` - Application layer rules
-- `architecture-infrastructure-*.mdc` - Infrastructure layer rules
+### Skills
 
-**Design:**
-- `design-naming.mdc` - Naming conventions
-- `design-functions.mdc` - Function standards
-- `design-classes-modules.mdc` - Class and module standards
-- `design-comments.mdc` - Comments and formatting
-- `design-errors.mdc` - Error handling
+Located in `.devin/skills/`:
 
-**Frontend:**
-- `frontend-components.mdc` - React component rules
-- `frontend-hooks.mdc` - React hooks rules
-- `frontend-css-modules.mdc` - CSS Modules styling
+**Test-Driven Development** (`test-driven-development/SKILL.md`):
+- Complete TDD cycle with Transformation Priority Premise (TPP)
+- 5 phases: REASON → RED → GREEN → REFACTOR → RE-EVALUATE
+- Preconditions and human intervention points
+- Evidence required before completion
+- Procedural verification steps
+
+### Architecture Rules
+
+Located in `.devin/rules/architecture/`:
+
+- `hexagonal.mdc` - Hexagonal architecture overview and dependency rules
+- `domain-entities.mdc` - Domain entity standards
+- `domain-value-objects.mdc` - Value object patterns
+- `domain-repositories.mdc` - Repository interface definitions
+- `domain-services.mdc` - Domain service patterns
+- `application-usecases.mdc` - Use case implementation rules
+- `application-dtos.mdc` - Data Transfer Object standards
+- `infrastructure-adapters.mdc` - Adapter implementation patterns
+- `infrastructure-factory.mdc` - Factory and dependency injection
+
+### Design Rules
+
+Located in `.devin/rules/`:
+
+- `design-naming.mdc` - Naming conventions and standards
+- `design-functions.mdc` - Function design principles
+- `design-classes-modules.mdc` - Class and module organization
+- `design-comments.mdc` - Code documentation guidelines
+- `design-errors.mdc` - Error handling patterns
+
+### Frontend Rules
+
+Located in `.devin/rules/frontend/`:
+
+- `components.mdc` - React component standards
+- `hooks.mdc` - React hooks best practices
+- `css-modules.mdc` - CSS Modules styling conventions
+
+### Testing Rules
+
+Located in `.devin/rules/testing/`:
+
+- `testing-standards.mdc` - Testing standards and best practices
 
 ## License
 
