@@ -1,5 +1,5 @@
 {
-  "name": "frontend-template",
+  "name": "codelaunch-agent-workflow-lab",
   "version": "1.0.0",
   "description": "Frontend template with hexagonal architecture and React",
   "type": "module",
