@@ -5,6 +5,17 @@ alwaysApply: true
 
 # Hexagonal Architecture
 
+## Architectural Constraint
+
+The agent must respect the existing architecture. It must not choose, replace, extend, or redesign the architectural style without explicit human approval.
+
+The following rules describe the current hexagonal architecture. The agent must:
+- Follow these rules when creating NEW code
+- Consult the Technical Lead before refactoring EXISTING code to comply
+- Never assume that violating these rules is an error without asking first
+
+---
+
 ## Module Structure (Vertical Slicing)
 
 Code is organized by **business modules**, not by technical layer (screaming architecture).
